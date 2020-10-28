@@ -1,1 +1,1 @@
-Welcome to the 20-21_PRA1 wiki!
+Práctica primera de la asignatura Tipologia y ciclo de vida de los datos
