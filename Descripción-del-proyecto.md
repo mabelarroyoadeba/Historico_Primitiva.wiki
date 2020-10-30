@@ -6,4 +6,7 @@ Realizada de forma individual por: Mabel Arroyo
 Archivos:
 
 Descripcion.pdf: Descripción del proyecto.
+
 Historico_Primitiva.ipynb: Notebook de Jupiter con el código Python para la extracción de los datos mediante web scraping.
+
+Readme.md: Descripción breve
