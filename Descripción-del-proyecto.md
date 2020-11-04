@@ -5,7 +5,7 @@ Realizada de forma individual por: Mabel Arroyo
 
 Archivos:
 
-Descripcion.pdf: Descripción del proyecto.
+Descripcion_Historico_Primitiva.pdf: Descripción del proyecto.
 
 Historico_Primitiva.csv: dataset con el resultado de la extracción (aún no disponible)
 
