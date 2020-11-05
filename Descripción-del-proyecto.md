@@ -7,7 +7,7 @@ Archivos:
 
 Descripcion_Historico_Primitiva.pdf: Descripción del proyecto.
 
-Historico_Primitiva.csv: dataset con el resultado de la extracción (aún no disponible)
+Historico_Primitiva.csv: dataset con el resultado de la extracción 
 
 Historico_Primitiva.ipynb: Notebook de Jupiter con el código Python para la extracción de los datos mediante web scraping.
 
